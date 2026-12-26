@@ -1,0 +1,31 @@
+package com.taka4602.line_wnt.ui
+
+/** Japanese strings: ChatRoom. Keyed by the English source string. */
+val JaChatRoom: Map<String, String> = mapOf(
+    "Back" to "戻る",
+    "Reload" to "再読み込み",
+    "Mark as read" to "既読にする",
+    "Reply" to "返信",
+    "Copy" to "コピー",
+    "Share" to "共有",
+    "Copy sticker URL" to "スタンプURLをコピー",
+    "Unsend" to "送信を取り消す",
+    "Copied" to "コピーしました",
+    "Copied sticker URL" to "スタンプURLをコピーしました",
+    "unsent" to "送信取消済み",
+    "Read" to "既読",
+    "Read %d" to "既読 %d",
+    "Read by %d" to "既読 %d人",
+    "Not read yet" to "未読",
+    "Close" to "閉じる",
+    "Original message not loaded" to "元のメッセージが読み込まれていません",
+    "Replying to %s" to "%s に返信中",
+    "Cancel reply" to "返信をキャンセル",
+    "Send a photo" to "写真を送信",
+    "Send a video" to "動画を送信",
+    "Stickers" to "スタンプ",
+    "Sticker" to "スタンプ",
+    "Message" to "メッセージ",
+    "Send" to "送信",
+    "No sticker packs" to "スタンプパックがありません",
+)
